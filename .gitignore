@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual envs
+.venv/
+venv/
+env/
+.python-version
+
+# Builds/dist
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs/coverage
+*.log
+logs/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.pyre/
+.pyright/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / env
+.env
+.env.*
+*.env
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Local data (RAG/DB/uploads/temp)
+data/chroma_db/
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.parquet
+uploads_*/
+
+# Node (future-proof)
+node_modules/
+
+# Docker misc
+*.pid
+*.seed
+
+# Swap
+*.swp
+*.swo

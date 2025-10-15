@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+data/chroma_db/
+.env
+.git/
+
